@@ -1,6 +1,28 @@
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+.cache/
+__pycache__/
+*.py[cod]
+
+# ROS workspace build output
 build/
 install/
 log/
-__pycache__/
-*.py[cod]
-.vscode/
