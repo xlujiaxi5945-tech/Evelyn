@@ -1,0 +1,12 @@
+trajectory:
+  joint_names:
+    - arm_1_joint
+    - arm_2_joint
+    - arm_3_joint
+    - arm_4_joint
+  points:
+    - positions: [0.0, 0.6219723259324925, -0.5853011170683716, 1.5341251179307758]
+      velocities: [0.0, 0.0, 0.0, 0.0]
+      time_from_start: 
+        sec: 4
+        nanosec: 0
